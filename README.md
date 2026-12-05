@@ -30,11 +30,13 @@ Started from the [Contrast](https://github.com/niklasbuschmann/contrast) theme.
 
 ## Adding to the Math and AI list
 
-    ruby scripts/add-link.rb URL --type "Talks & Panels" [--people "A and B"] [--dry-run]
+    ruby scripts/add-link.rb URL [--tags "talks"] [--people "A and B"] [--description "..."] [--link "Slides=URL"] [-n]
 
-Fetches the title, date, and source (YouTube channel, site, or arXiv, plus authors for papers)
-and adds the entry to `_data/mathai.yml` at the top of its type's group. Check the entry before
-committing; speakers usually need `--people`. Run it without arguments to see all options.
+(`mathai-add` is a launcher for this script, kept in `~/Tools/Website`; or run `ruby scripts/add-link.rb` directly.) Fetches the title, date, source and authors or
+speakers (YouTube channel, arXiv, or the page's metadata) and adds the entry at the top of its
+type's group. Without `--tags` the type is guessed from the link. By default it writes to the
+Obsidian working copy (`Notes/Math and AI/Math and AI List.md`); `--website` writes
+`_data/mathai.yml`. Guessed speakers are flagged: check them. `mathai-add --help` lists all options.
 
 ## Math and AI timeline
 
