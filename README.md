@@ -140,3 +140,7 @@ become titles automatically (`metric-spaces` → "Metric Spaces"); set special n
   map asks for a topic or focus first (with a "Draw anyway" button), and above 150 boxes or 400
   arrows it uses a quicker layout without note boxes (`MAX_DRAW`, `MAX_DAGRE`, `MAX_DAGRE_EDGES`).
 - Implementation: `_plugins/academic_notes.rb`; styles at the end of `_sass/retro.sass`.
+- Most notes are generated from an Obsidian vault by a private script and say `generated: vault` in
+  their front matter: edit those in the vault, not here. `_notes/.published.json` records which files
+  it wrote (and their old addresses, for `redirect_from`); the block between the `publish-notes`
+  markers in `_data/note_topics.yml` is written by it too.

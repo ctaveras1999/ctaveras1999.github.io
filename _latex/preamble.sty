@@ -10,8 +10,8 @@
 \newcommand{\inv}[1]{{#1}^{-1}}
 \newcommand{\pinv}[1]{\left(#1\right)^{-1}}
 \newcommand{\vphi}{\varphi}
-\newcommand{\image}{\text{im}}
-\newcommand{\one}{\mathds{1}}
+\newcommand{\image}{\operatorname{im}}
+\newcommand{\1}{\mathbb{1}}
 
 % Brackets and Parentheses
 \newcommand{\bigparen}[1]{\left(#1\right)}
@@ -22,11 +22,11 @@
 \renewcommand{\brack}[1]{[#1]}
 
 % Topology
-\newcommand{\bd}{\text{bd}}
+\newcommand{\bd}{\operatorname{bd}}
 \newcommand{\closure}[1]{\overline{#1}}
-\newcommand{\supp}{\text{supp}}
-\newcommand{\Int}{\text{Int}}
-\newcommand{\Ext}{\text{Ext}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\Int}{\operatorname{Int}}
+\newcommand{\Ext}{\operatorname{Ext}}
 \newcommand{\fprod}{\mathop{\large \ast}}
 \newcommand{\normgen}[1]{\langle\langle #1 \rangle\rangle}
 \newcommand{\inc}[2]{#1 \hookrightarrow #2}
@@ -39,7 +39,7 @@
 \newcommand{\cballns}[3]{\overline{B_{#1}}(#2, #3)}
 \newcommand{\ballorigin}[1]{B_{0}(#1)}
 \newcommand{\cballorigin}[1]{\overline{B_{0}(#1)}}
-\newcommand{\diam}{\text{diam}}
+\newcommand{\diam}{\operatorname{diam}}
 \newcommand{\abs}[1]{\left\lvert #1 \right\rvert}
 
 % Functional Analysis
@@ -52,9 +52,9 @@
 \newcommand{\normtwo}[1]{\left\lVert #1 \right\rVert_2}
 \newcommand{\normone}[1]{\left\lVert #1 \right\rVert_1}
 \newcommand{\normdot}{\lVert \cdot \rVert}
-\newcommand{\Tr}{\text{Tr}}
-\newcommand{\tr}{\text{tr}}
-\newcommand{\id}{\text{id}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\id}{\mathrm{id}}
 \newcommand{\proj}[2]{\text{proj}_{#2}\left(#1\right)}
 \newcommand{\prl}{||}                                       % Parallel Component
 \newcommand{\setbasis}[3]{\set{#1_#2}_{#2 \in #3}}
@@ -103,14 +103,15 @@
 \newcommand{\ordlex}{>_{\text{lex}}}
 \newcommand{\ordgrlex}{>_{\text{grlex}}}
 \newcommand{\ordgrevlex}{>_{\text{grevlex}}}
-\newcommand{\multideg}{\text{multideg}}
-\newcommand{\LT}{\text{LT}}
-\newcommand{\LM}{\text{LM}}
-\newcommand{\LC}{\text{LC}}
-\newcommand{\Tor}{\text{Tor}}
-\newcommand{\Hom}{\text{Hom}}
-\newcommand{\End}{\text{End}}
-\newcommand{\Ann}{\text{Ann}}
+\newcommand{\multideg}{\operatorname{multideg}}
+\newcommand{\LT}{\operatorname{LT}}
+\newcommand{\LM}{\operatorname{LM}}
+\newcommand{\LC}{\operatorname{LC}}
+\newcommand{\Tor}{\operatorname{Tor}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\End}{\operatorname{End}}
+\newcommand{\Ann}{\operatorname{Ann}}
+\newcommand{\perm}[1]{\left(#1\right)}
 
 % Conditionals
 \newcommand{\caseline}[2]{#1 & \text{if }#2}
@@ -146,7 +147,7 @@
 \newcommand{\RP}{\mathbb{RP}}
 
 % Probability
-\newcommand{\var}{\text{var}}
+\newcommand{\var}{\operatorname{var}}
 \newcommand{\toip}{\xrightarrow{i.p.}}
 \newcommand{\toas}{\xrightarrow{a.s.}}
 \newcommand{\tonorm}{\xrightarrow{\normdot}}
@@ -248,10 +249,12 @@
 \newcommand{\bZ}{\mathbf{Z}}
 
 % Complex Numbers
-\newcommand{\real}{\text{ Re}}
+\newcommand{\real}{\operatorname{Re}}
 \newcommand{\mi}{\mathrm{i}} %% roman "i" %%
-\renewcommand{\Im}{\text{Im}}
-\renewcommand{\Re}{\text{Re}}
+\renewcommand{\Im}{\operatorname{Im}}
+\renewcommand{\Re}{\operatorname{Re}}
+%% unicode-math redefines \Re/\Im as fraktur symbols at \begin{document}; re-apply ours after all begin-document hooks
+%% unicode-math: classic AMS blackboard bold (msbm) for \mathbb (\RR, \CC, ...) instead of Latin Modern Math's thin one; \1 keeps 𝟙 (msbm has no 1)
 
 % Editing
 \newcommand{\red}[1]{\textcolor{red}{#1}}
@@ -262,8 +265,8 @@
 	\newcommand{\epm}{\end{pmatrix}}
 \newcommand{\bbm}{\begin{pmatrix}}
 	\newcommand{\ebm}{\end{pmatrix}}
-\newcommand{\Ran}{\text{Ran}}
-\newcommand{\Ker}{\text{Ker}}
+\newcommand{\Ran}{\operatorname{Ran}}
+\newcommand{\Ker}{\operatorname{Ker}}
 
 % Text Shortcuts
 \newcommand{\schrod}{\text{Schr\"odinger}\xspace}
@@ -275,5 +278,5 @@
 
 % Command Shortcuts
 \renewcommand{\tilde}{\widetilde}
-\newcommand{\andspace}{\quad \text{and} \quad}
+\newcommand{\andspace}{\quad \text{and} \quad} 
 \newcommand{\definedby}{\quad \text{defined by} \quad}

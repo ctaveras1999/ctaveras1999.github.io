@@ -2,3 +2,9 @@
 # here are named automatically: "metric-spaces" -> "Metric Spaces". Examples:
 # pde: PDE
 # odes: ODEs
+
+# >>> publish-notes: generated, do not edit between these lines
+general-topology: "54 General Topology"
+group-theory-and-generalizations: "20 Group Theory and Generalizations"
+measure-and-integration: "28 Measure and Integration"
+# <<< publish-notes
