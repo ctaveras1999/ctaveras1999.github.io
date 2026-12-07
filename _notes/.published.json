@@ -1,40 +1,4 @@
 {
- "notes": {
-  "Group Basics": {
-   "file": "_notes/group-theory-and-generalizations/group-basics.md",
-   "source": "Math/Topics/20 Group Theory and Generalizations/Group Basics.md",
-   "redirect_from": [
-    "/math/notes/algebra/groups/groups-basics/"
-   ]
-  },
-  "Lebesgue Integration": {
-   "file": "_notes/measure-and-integration/integration/lebesgue-integration.md",
-   "source": "Math/Topics/28 Measure and Integration/Integration/Lebesgue Integration.md",
-   "redirect_from": [
-    "/math/notes/analysis/functional-analysis/lp-spaces/"
-   ]
-  },
-  "Measure Space Basics": {
-   "file": "_notes/measure-and-integration/measures/measure-space-basics.md",
-   "source": "Math/Topics/28 Measure and Integration/Measures/Measure Space Basics.md",
-   "redirect_from": [
-    "/math/notes/analysis/measure-theory/sigma-algebras/"
-   ]
-  },
-  "Metric Space Basics": {
-   "file": "_notes/general-topology/metric-spaces/metric-space-basics.md",
-   "source": "Math/Topics/54 General Topology/Metric Spaces/Metric Space Basics.md",
-   "redirect_from": [
-    "/math/notes/analysis/metric-spaces/"
-   ]
-  },
-  "Topological Spaces": {
-   "file": "_notes/general-topology/basics/topological-spaces.md",
-   "source": "Math/Topics/54 General Topology/Basics/Topological Spaces.md",
-   "redirect_from": [
-    "/math/notes/topology/general-topology/topological-spaces/"
-   ]
-  }
- },
+ "notes": {},
  "media": []
 }
