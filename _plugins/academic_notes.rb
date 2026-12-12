@@ -11,8 +11,9 @@
 #   ^def-continuity
 #
 #   Types: def, thm, lem, prop, cor, claim, example, axiom, assumption, exercise, conjecture,
-#   hypothesis (numbered); proof, remark, solution (unnumbered). Long names work too
+#   hypothesis, joke (numbered); proof, remark, solution (unnumbered). Long names work too
 #   (definition, theorem, ...). Options: [!thm|A.1] manual number, [!thm|*] unnumbered,
+#   [!thm|key] / [!thm|core A.1] importance marks (ignored here; the vault's CompendiMath uses them),
 #   [!thm]- / [!thm]+ collapsible (folded / open). "> [!proof] [[#^thm-x]]" titles a proof
 #   "Proof of Theorem 1.2". Blocks can be nested with extra ">".
 #
@@ -66,7 +67,8 @@ module AcademicNotes
     "hypothesis" => "Hypothesis", "hyp" => "Hypothesis",
     "proof" => "Proof", "pf" => "Proof",
     "remark" => "Remark", "rem" => "Remark", "rmk" => "Remark",
-    "solution" => "Solution", "sol" => "Solution"
+    "solution" => "Solution", "sol" => "Solution",
+    "joke" => "Joke", "jk" => "Joke"
   }.freeze
   UNNUMBERED = %w[Proof Remark Solution].freeze
   CALLOUT = /\A\[!(\w+)(?:\|([^\]]*))?\]([+-])?[ \t]*(.*)\z/
@@ -221,6 +223,12 @@ module AcademicNotes
     def block(type, meta, fold, title, body, label, outer)
       name = TYPES[type]
       number = nil
+      # Importance marks from the vault's CompendiMath plugin ([!thm|key], [!thm|core 4.4.17]) are not numbers:
+      # drop them, and a block with only a mark is numbered as usual.
+      if meta && meta.split(/[\s,]+/).any? { |w| %w[key core].include?(w.downcase) }
+        rest = meta.split(/[\s,]+/).reject { |w| %w[key core].include?(w.downcase) }
+        meta = rest.empty? ? nil : rest.join(" ")
+      end
       unless UNNUMBERED.include?(name) || %w[* -].include?(meta.to_s.strip) || meta == ""
         if meta.nil? || meta.strip == "auto"
           @counter += 1
